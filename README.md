@@ -1,2 +1,2 @@
 # steve-privacidad
-sre
+steve politica de privacidad
